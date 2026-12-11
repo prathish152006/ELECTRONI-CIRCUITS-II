@@ -13,12 +13,17 @@
 <img width="617" height="393" alt="image" src="https://github.com/user-attachments/assets/77ad03ce-ee9e-4a7e-950b-eeaad0aaa300" />
 
 ## Tabulation
+<img width="722" height="1280" alt="image" src="https://github.com/user-attachments/assets/26637b71-c8c7-4932-8588-a1635c507ffc" />
+
 
 
 ## Graph
+<img width="1280" height="722" alt="image" src="https://github.com/user-attachments/assets/9326f7e1-eabe-41b5-a4c4-471560907452" />
+
 
 
 ## Sample images 
+<img width="722" height="1280" alt="image" src="https://github.com/user-attachments/assets/0ebf9f7c-32a9-4af1-adff-6be6c72928a4" />
 
 
 ## **Result**
