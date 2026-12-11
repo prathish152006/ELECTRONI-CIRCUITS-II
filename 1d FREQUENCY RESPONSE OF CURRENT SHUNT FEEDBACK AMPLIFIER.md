@@ -15,14 +15,22 @@
 
 # Tabulation
 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/7ddb31fc-b9ef-40d0-9a8c-ce9ce10670b0" />
+
+
 
 # Graph
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/fb3d5cf2-9067-4811-b75d-cfe7a31aa9b1" />
 
 
 # Sample images 
 
 
 ### **Result**
+
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/38549d73-c208-43cf-9507-d445a6e47fe1" />
 
 Thus the current shunt feedback amplifier is designed and constructed  and the following parameters are calculated.
 | S.No | Parameters | Without Feedback | With Feedback |
