@@ -16,11 +16,20 @@
 
 # Tabulation
 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/fd1f6a76-b437-43b6-aa65-9d416fac522b" />
+
+
 
 # Graph
 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/98e052da-2b27-49dd-97f2-c1819db75d99" />
+
+
 
 # Sample images 
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/42811d09-e093-48c2-8961-447a190d0fed" />
+
 
 
 ### **Result**
