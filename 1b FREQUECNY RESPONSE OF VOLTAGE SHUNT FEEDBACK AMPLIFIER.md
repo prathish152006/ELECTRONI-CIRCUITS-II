@@ -15,15 +15,20 @@
 <img width="689" height="382" alt="image" src="https://github.com/user-attachments/assets/0ce0d0fa-b220-4727-bdc4-d6a9b06bd56c" />
 
 # Tabulation
+<img width="1280" height="722" alt="image" src="https://github.com/user-attachments/assets/f6edce42-b23f-4787-a569-571b91f4c87e" />
 
 
 # Graph
+<img width="1280" height="722" alt="image" src="https://github.com/user-attachments/assets/1ae1565f-0460-4d7f-8b01-3c40ca6242cf" />
+
 
 
 # Sample images 
 
 
 ### **Result**
+<img width="1280" height="722" alt="image" src="https://github.com/user-attachments/assets/a3bd8dff-82e3-45d7-8cbe-ba913d1d744d" />
+
 
 Thus the voltage shunt feedback amplifier is designed and constructed  and the following parameters are calculated.
 | S.No | Parameters | Without Feedback | With Feedback |
